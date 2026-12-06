@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données ADEME et INSEE conservées dans le bucket
+/data/
+
+# Cache des téléchargements mensuels et bases DuckDB locales
+/cache/
+*.duckdb
+*.duckdb.wal
