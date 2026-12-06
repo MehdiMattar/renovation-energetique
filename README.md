@@ -50,7 +50,7 @@ flowchart TD
 | Extraction | Récupérer et sélectionner les étapes des audits, publier le Parquet bronze | Python, DuckDB, Google Cloud Storage |
 | Transformation | Nettoyer les données et rapprocher audits et revenus par commune | Python, pandas, Parquet |
 | Chargement | Construire les tables relationnelles à partir du silver | Python, DuckDB, MotherDuck |
-| Machine learning | Entraîner, comparer et enregistrer les modèles | Jupyter, scikit-learn, XGBoost, joblib |
+| Machine learning | Entraîner, comparer et enregistrer les modèles | Jupyter, scikit-learn, HistGradientBoostingRegressor, joblib |
 | API modèle | Exposer les options du formulaire et les prédictions | FastAPI, Pydantic, Uvicorn, Docker |
 | Restitution | Afficher les tableaux de bord et le simulateur | Streamlit, Plotly, Docker |
 
