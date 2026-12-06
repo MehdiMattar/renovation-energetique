@@ -6,7 +6,7 @@
 Mehdi Mattar · Camille-Amélie Sand · Guillaume Stezycki · Abdel Hakim Inoussa
 
 **Tester l’application sur Render** —  
-<!-- Coller ici le lien public une fois la démo testée. -->
+https://renovation-streamlit.onrender.com/
 
 ## 1. Contexte et objectif
 
