@@ -2,7 +2,8 @@ services:
   # Service qui charge model.joblib et reçoit les requêtes HTTP.
   api:
     build:
-      context: ./api
+      context: ..
+      dockerfile: streamlit/api/Dockerfile
     # Exposer le service uniquement sur le poste de démonstration.
     ports: ["127.0.0.1:8000:8000"]
     # Monter le modèle local en lecture seule.
